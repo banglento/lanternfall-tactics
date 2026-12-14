@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall Tactics — turn-based grid tactics</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='55' r='38' fill='%23ffb347'/%3E%3Crect x='38' y='4' width='24' height='14' rx='4' fill='%233a2a12'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #141021;
+    overflow: hidden;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #wrap {
+    height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    background:
+      radial-gradient(1100px 620px at 22% 8%, #3a2a5e 0%, rgba(58,42,94,0) 60%),
+      radial-gradient(900px 560px at 88% 96%, #173a4a 0%, rgba(23,58,74,0) 55%),
+      #141021;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    box-shadow: 0 24px 80px rgba(0,0,0,.65);
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" aria-label="Lanternfall Tactics game board"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
